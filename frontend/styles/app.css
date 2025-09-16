@@ -1,0 +1,101 @@
+/* Modern base styles */
+:root {
+  --primary: #ff6b3d;
+  --primary-600: #e4582a;
+  --bg: #f5f3ff;
+  --bg-2: #eef2ff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --radius: 12px;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  cursor: default;
+}
+
+main {
+  /* padding: 0.5rem 1rem; reduce top space under header */
+  /* max-width: 1200px; */
+  margin: 0 auto; /* center content so outside area shows black */
+}
+
+.btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn.secondary {
+  background: #fff;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn.checkout {
+  width: 100%;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.meal-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+/* Clickable brand */
+.brand { cursor: pointer; }
+/* frontend/styles/app.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f7;
+}
+
+.main-container {
+  /* max-width: 1200px; */
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.btn.small {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+}

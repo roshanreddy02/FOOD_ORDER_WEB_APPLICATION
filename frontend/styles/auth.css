@@ -1,0 +1,107 @@
+.auth-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.auth-modal {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  padding: 1.5rem;
+}
+
+.auth-modal h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.auth-modal form input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 0.4rem 0;
+}
+
+.auth-modal .btn {
+  width: 100%;
+  margin-top: 0.8rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background: #1e90ff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.auth-modal .btn.switch {
+  background: transparent;
+  color: #1e90ff;
+  border: 1px solid #1e90ff;
+}
+
+.auth-modal .error {
+  color: #e53935;
+  font-weight: 600;
+}
+/* frontend/styles/auth.css */
+.auth-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-modal {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.auth-modal h2 {
+  margin-bottom: 1rem;
+}
+
+.auth-modal input {
+  width: 90%;
+  padding: 0.6rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.auth-modal .btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff6f61;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.auth-modal .btn.switch {
+  background: transparent;
+  color: #ff6f61;
+  margin-top: 1rem;
+}
+
+.auth-modal .error {
+  color: red;
+  margin-bottom: 0.5rem;
+}

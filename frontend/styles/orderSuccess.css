@@ -1,0 +1,10 @@
+.order-success {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #eaffea;
+  border-radius: 10px;
+  text-align: center;
+  color: #28a745;
+  font-weight: bold;
+}

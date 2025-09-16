@@ -4,4 +4,11 @@ import react from '@vitejs/plugin-react'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
+  server: {
+    proxy: {
+      '/users': 'http://localhost:3005',
+      '/meals': 'http://localhost:3005',
+      '/orders': 'http://localhost:3005'
+    }
+  }
 })
